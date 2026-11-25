@@ -21,7 +21,7 @@ I build deterministic guardrails, context engines, and zero-trust execution sand
     <tr>
       <td>
         <b><a href="https://github.com/WatchLLM/watchllm-oss">WatchLLM</a></b><br/>
-        <sub><code>v0.1.1</code> · Agent Governance</sub>
+        <sub><code>v0.1.2</code> · Agent Governance</sub>
       </td>
       <td>
         In-flight AST interceptor for agent tooling. Validates file mutations, secrets exposure, and boundary violations before reaching disk.
@@ -34,7 +34,7 @@ I build deterministic guardrails, context engines, and zero-trust execution sand
     <tr>
       <td>
         <b><a href="https://github.com/klyd-studio/klyd-harness">Klyd</a></b><br/>
-        <sub><code>v0.2.2</code> · PyPI Package</sub>
+        <sub><code>v0.2.5</code> · PyPI Package</sub>
       </td>
       <td>
         Git-hook-driven decision harness. Ingests commit diffs into SQLite via recursive CTEs to enforce architectural memory across agent prompts.
