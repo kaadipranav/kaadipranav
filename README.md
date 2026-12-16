@@ -1,8 +1,10 @@
-
+---
 
 <div align="center">
   <img src="assets/bannerimage.png" alt="Kaadz — Systems // Design // Code" width="100%" />
 </div>
+
+---
 
 <br/>
 
